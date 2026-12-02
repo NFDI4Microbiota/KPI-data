@@ -1,0 +1,11 @@
+url_path,views_total,views_unique
+/metagenomics/metagenomics-tk,38,18
+/metagenomics/metagenomics-tk/actions/runs/45404677194,12,1
+/metagenomics/metagenomics-tk/issues,11,2
+/metagenomics/metagenomics-tk/actions,10,1
+/metagenomics/metagenomics-tk/actions/workflows/workflow_modules.yml,6,1
+/metagenomics/metagenomics-tk/actions/runs/45404677194/job/138489918739,4,1
+/metagenomics/metagenomics-tk/actions/runs/45404677194/job/140923562397,4,1
+/metagenomics/metagenomics-tk/releases,4,1
+/metagenomics/metagenomics-tk/blob/master/default/fullPipeline_illumina_nanpore.yml,3,2
+/metagenomics/metagenomics-tk/tree/master,3,2
