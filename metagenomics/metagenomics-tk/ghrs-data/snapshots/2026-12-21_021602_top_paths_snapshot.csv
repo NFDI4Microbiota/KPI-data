@@ -1,0 +1,11 @@
+url_path,views_total,views_unique
+/metagenomics/metagenomics-tk,68,18
+/metagenomics/metagenomics-tk/actions,47,3
+/metagenomics/metagenomics-tk/pulls,20,2
+/metagenomics/metagenomics-tk/actions/runs/47580369672,19,2
+/metagenomics/metagenomics-tk/actions/runs/48887481337,16,3
+/metagenomics/metagenomics-tk/actions/runs/48887481337/job/151536888612,16,1
+/metagenomics/metagenomics-tk/tree/dev,16,1
+/metagenomics/metagenomics-tk/blob/dev/modules/binning/processes.nf,15,1
+/metagenomics/metagenomics-tk/issues,14,3
+/metagenomics/metagenomics-tk/actions/runs/48887481337/job/150360270872,10,1
