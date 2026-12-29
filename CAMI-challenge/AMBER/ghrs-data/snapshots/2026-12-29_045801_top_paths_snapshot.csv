@@ -1,0 +1,11 @@
+url_path,views_total,views_unique
+/CAMI-challenge/AMBER,14,13
+/CAMI-challenge/AMBER/tree/master/cami_amber,4,2
+/CAMI-challenge/AMBER/blob/master/README.md,2,2
+/CAMI-challenge/AMBER/releases/tag/v2.0.5,2,2
+/CAMI-challenge/AMBER/blob/master/cami_amber/binning_classes.py,2,1
+/CAMI-challenge/AMBER/blob/7f2f6db78983c5bf2e119f2f0bed792e1e2b7679/test/summary.tsv,1,1
+/CAMI-challenge/AMBER/blob/d372e0f43ac64473731a9fab8671c48a1b87e260/genome_recovery.py,1,1
+/CAMI-challenge/AMBER/blob/master/Dockerfile,1,1
+/CAMI-challenge/AMBER/blob/master/cami_amber/evaluate.py,1,1
+/CAMI-challenge/AMBER/blob/master/cami_amber/plots.py,1,1
