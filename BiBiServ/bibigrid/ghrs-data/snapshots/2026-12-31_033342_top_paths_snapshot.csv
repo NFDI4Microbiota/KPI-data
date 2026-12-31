@@ -1,0 +1,11 @@
+url_path,views_total,views_unique
+/BiBiServ/bibigrid,3,3
+/BiBiServ/bibigrid/blob/f2015f9985f56a287e10d4edf48d7874f3100dd1/tests/test_ansible_configurator.py,3,3
+/BiBiServ/bibigrid/blob/master/requirements-rest.txt,3,3
+/BiBiServ/bibigrid/blob/1e0cb2f8a07cfdf4be4e42c53f5e1eeb6283c918/docs/CONFIGURATION_SCHEMA.md,2,2
+/BiBiServ/bibigrid/blob/29620c9eea3298f4cd5f59588e44fe5c4bf88aa8/.github/workflows/publish_docker_dev.yml,2,2
+/BiBiServ/bibigrid/blob/42ce517642b86e5b5d240020b3bf017708c47636/docs/README.md,2,2
+/BiBiServ/bibigrid/blob/65022eed2a39effa4151ce457731326bfbe4421d/docs/cloud-providers/CONFIGURATION.md,2,2
+/BiBiServ/bibigrid/blob/b9a47f38041f47803662f5c4a1b9ce0f51028ad7/docs/README.md,2,2
+/BiBiServ/bibigrid/blob/c3f79f160efc937eccebb07afc5e496dc30907f2/tests/test_sshHandler.py,2,2
+/BiBiServ/bibigrid/blob/e06b150e5de6079d796189a31e63dd97996a9b66/docs/README.md,2,2
