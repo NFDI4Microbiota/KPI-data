@@ -1,0 +1,11 @@
+url_path,views_total,views_unique
+/metagenomics/metagenomics-tk,40,11
+/metagenomics/metagenomics-tk/pulls,17,3
+/metagenomics/metagenomics-tk/actions,16,1
+/metagenomics/metagenomics-tk/pull/454,13,4
+/metagenomics/metagenomics-tk/pull/453,12,2
+/metagenomics/metagenomics-tk/issues,11,3
+/metagenomics/metagenomics-tk/blob/dev/modules/binning/processes.nf,10,3
+/metagenomics/metagenomics-tk/tree/dev,8,2
+/metagenomics/metagenomics-tk/actions/workflows/prodTest.yml,6,1
+/metagenomics/metagenomics-tk/releases,6,1
